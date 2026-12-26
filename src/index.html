@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jogo da Velha 2.0</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Jogo da Velha 2.0</h1>
+      <p class="subtitle">Você escolhe a casa, o adversário sofre as consequências.</p>
+    </header>
+
+    <section class="scoreboard" aria-label="Placar">
+      <div>X <span id="score-x">0</span></div>
+      <div>Empates <span id="score-draw">0</span></div>
+      <div>0 <span id="score-o">0</span></div>
+    </section>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <div id="board" class="board" aria-label="Tabuleiro do Jogo da Velha 2.0"></div>
+
+    <section class="controls">
+      <button id="restart" class="restart" type="button">Novo jogo</button>
+      <button id="reset-scores" class="link-btn" type="button">Zerar placar</button>
+    </section>
+
+    <details class="rules">
+      <summary>Como jogar</summary>
+      <ul>
+        <li>Vença um jogo da velha pequeno para conquistar aquela casa do tabuleiro grande.</li>
+        <li>Faça três casas em linha, coluna ou diagonal no tabuleiro grande para vencer o jogo.</li>
+        <li>A casa em que você joga define em qual tabuleiro o adversário irá jogar na próxima rodada.</li>
+        <li>Se esse tabuleiro já estiver decidido, o adversário joga em qualquer tabuleiro que ainda não foi definido.</li>
+      </ul>
+    </details>
+  </main>
+
+  <script src="js/board.js"></script>
+  <script src="js/ultimate.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
